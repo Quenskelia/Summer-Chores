@@ -1,0 +1,5 @@
+This is a list of chores used as a test for using callback functions.
+I have listed the chores and the times to complete each of them.
+All done using JavaScript to create functions with a timed delay with setTimeout.
+If all run true, everything gets listed and the completed message ends the chain.
+However, if one is false (not finished) then a fail message appears, stopping the rest from continuing.

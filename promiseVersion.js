@@ -73,6 +73,6 @@ function doChores(person){
     .then(function(){return collectWood(person);})
     .then(function(){return waterGarden(person);})
     .then(function(){console.log(person + " finished all their chores!");})
-    .catch(function(error){console.log(person + " fell asleep and couldn't finish all their chores!");});
+    .catch(function(){console.log(person + " fell asleep and couldn't finish all their chores!");});
 }
 doChores("John");

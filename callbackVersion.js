@@ -1,17 +1,9 @@
 function mowYard(person, callback){
-    var choreCompleted = Math.random() < 0.5;
-
-
     setTimeout(function(){
-    if(choreCompleted){
-    console.log(person + " mowed the yard");
-    callback();
-    }else {
-    console.log(person + " fell asleep after mowing the yard");
-    }
+        console.log(person + " mowed the yard");
+        callback();
     }, 2000);
 }
-
 
 
 function weedEat(person, callback){

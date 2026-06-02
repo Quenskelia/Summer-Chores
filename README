@@ -3,3 +3,7 @@ I have listed the chores and the times to complete each of them.
 All done using JavaScript to create functions with a timed delay with setTimeout.
 If all run true, everything gets listed and the completed message ends the chain.
 However, if one is false (not finished) then a fail message appears, stopping the rest from continuing.
+
+I have now also added a promise version of the chore list. Where as in callbackVersion I used callbacks. 
+In promiseVersion I used promises to have the chore list generate instead of using callbacks. 
+Both version do include a Math.random() to simulate a 50/50 chance of falling asleep.

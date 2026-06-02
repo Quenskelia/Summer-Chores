@@ -1,5 +1,6 @@
 function mowYard(person, callback){
-    var choreCompleted = true; //Change to test the Flase.
+    var choreCompleted = Math.random() < 0.5;
+
 
     setTimeout(function(){
     if(choreCompleted){
@@ -14,11 +15,11 @@ function mowYard(person, callback){
 
 
 function weedEat(person, callback){
-    var choreCompleted = true; //Change to test the Flase.
+    var choreCompleted = Math.random() < 0.5;
 
     setTimeout(function(){
     if(choreCompleted){
-        console.log(person + " finshed using the weed eater");
+        console.log(person + " finished using the weed eater");
         callback();
     } else {
         console.log(person + " fell asleep after mowing the yard");
@@ -27,24 +28,24 @@ function weedEat(person, callback){
 }
 
 function trimHedges(person, callback){
-    var choreCompleted = true; //Change to test the Flase.
+    var choreCompleted = Math.random() < 0.5;
 
     setTimeout(function(){
     if(choreCompleted){
         console.log(person + " finished trimming the hedges");
         callback();
     } else {
-        console.log(person + "fell asleep after weed eating the yard");
+        console.log(person + " fell asleep after weed eating the yard");
     }
     }, 1000);
 }
 
 function collectWood(person, callback){
-    var choreCompleted = true; //Change to test the Flase.
+    var choreCompleted = Math.random() < 0.5;
 
     setTimeout(function(){
     if(choreCompleted){
-        console.log(person + " finsihed collecting wood");
+        console.log(person + " finished collecting wood");
         callback();
     } else {
         console.log(person + " fell asleep after trimming the hedges");
@@ -53,11 +54,11 @@ function collectWood(person, callback){
 }
 
 function waterGarden(person, callback){
-    var choreCompleted = true; //Change to test the Flase.
+    var choreCompleted = Math.random() < 0.5;
 
     setTimeout(function(){
     if(choreCompleted){
-        console.log(person + " finsihed watering the garden");
+        console.log(person + " finished watering the garden");
         callback();
     } else {
         console.log(person + " fell asleep after collecting wood");

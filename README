@@ -7,3 +7,6 @@ However, if one is false (not finished) then a fail message appears, stopping th
 I have now also added a promise version of the chore list. Where as in callbackVersion I used callbacks. 
 In promiseVersion I used promises to have the chore list generate instead of using callbacks. 
 Both version do include a Math.random() to simulate a 50/50 chance of falling asleep.
+
+The async/await version of the summer chores has been created. It uses promises to line up the functions, but uses async/await 
+for makeing the code aysnchronous. It uses the same outline as the promise version, however, I did change the percentages of the chances of success/failure.

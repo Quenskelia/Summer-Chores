@@ -1,7 +1,7 @@
 function mowYard(person){
     return new Promise (function(resolve){
         setTimeout(function(){
-            console.log(person + " mowed the yard");
+            console.log(person + " mowed the yard.");
             resolve();
         }, 2000);
     });
@@ -11,10 +11,10 @@ function weedEat(person){
         var choreCompleted = Math.random() < 0.5;
         setTimeout(function(){
             if(choreCompleted){
-                console.log(person + " finished using the weed eater");
+                console.log(person + " finished using the weed eater.");
                 resolve();
             } else {
-                console.log(person + " fell asleep after mowing the yard");
+                console.log(person + " fell asleep after mowing the yard.");
                 reject();
             }
         }, 1500);
@@ -25,10 +25,10 @@ function trimHedges(person){
         var choreCompleted = Math.random() < 0.5;
         setTimeout(function(){
             if(choreCompleted){
-                console.log(person + " finished trimming the hedges");
+                console.log(person + " finished trimming the hedges.");
                 resolve();
             } else {
-                console.log(person + " fell asleep after weed eating the yard");
+                console.log(person + " fell asleep after weed eating the yard.");
                 reject();
             }
         }, 1000);
@@ -39,10 +39,10 @@ function collectWood(person){
         var choreCompleted = Math.random() < 0.5;
         setTimeout(function(){
             if(choreCompleted){
-                console.log(person + " finished collecting wood");
+                console.log(person + " finished collecting wood.");
                 resolve();
             } else {
-                console.log(person + " fell asleep after trimming the hedges");
+                console.log(person + " fell asleep after trimming the hedges.");
                 reject();
             }
         }, 2500);
@@ -53,10 +53,10 @@ function waterGarden(person){
         var choreCompleted = Math.random() < 0.5;
         setTimeout(function(){
             if(choreCompleted){
-                console.log(person + " finished watering the garden");
+                console.log(person + " finished watering the garden.");
                 resolve();
             } else {
-                console.log(person + " fell asleep after collecting wood");
+                console.log(person + " fell asleep after collecting wood.");
                 reject();
             }
         }, 500);

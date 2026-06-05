@@ -1,6 +1,6 @@
 function mowYard(person, callback){
     setTimeout(function(){
-        console.log(person + " mowed the yard");
+        console.log(person + " mowed the yard.");
         callback();
     }, 2000);
 }
@@ -11,10 +11,11 @@ function weedEat(person, callback){
 
     setTimeout(function(){
     if(choreCompleted){
-        console.log(person + " finished using the weed eater");
+        console.log(person + " finished using the weed eater.");
         callback();
     } else {
-        console.log(person + " fell asleep after mowing the yard");
+        console.log(person + " fell asleep after mowing the yard.");
+        
     }   
     }, 1500);
 }
@@ -24,10 +25,10 @@ function trimHedges(person, callback){
 
     setTimeout(function(){
     if(choreCompleted){
-        console.log(person + " finished trimming the hedges");
+        console.log(person + " finished trimming the hedges.");
         callback();
     } else {
-        console.log(person + " fell asleep after weed eating the yard");
+        console.log(person + " fell asleep after weed eating the yard.");
     }
     }, 1000);
 }
@@ -37,10 +38,10 @@ function collectWood(person, callback){
 
     setTimeout(function(){
     if(choreCompleted){
-        console.log(person + " finished collecting wood");
+        console.log(person + " finished collecting wood.");
         callback();
     } else {
-        console.log(person + " fell asleep after trimming the hedges");
+        console.log(person + " fell asleep after trimming the hedges.");
     }
     }, 2500);
 }
@@ -50,10 +51,10 @@ function waterGarden(person, callback){
 
     setTimeout(function(){
     if(choreCompleted){
-        console.log(person + " finished watering the garden");
+        console.log(person + " finished watering the garden.");
         callback();
     } else {
-        console.log(person + " fell asleep after collecting wood");
+        console.log(person + " fell asleep after collecting wood.");
     }
 }, 500);
 }
